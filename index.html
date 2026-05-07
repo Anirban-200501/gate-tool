@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GATE CSE Prep Tool</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f5f7fb;
+      color: #222;
+      overflow-x: hidden;
+    }
+
+    /* NAVBAR */
+
+    nav {
+      width: 100%;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: white;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav h2 {
+      color: #0b57d0;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #222;
+      font-weight: bold;
+    }
+
+    /* HERO SECTION */
+
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 8%;
+      background: linear-gradient(to right, #dbeafe, #eff6ff);
+    }
+
+    .hero h1 {
+      font-size: 70px;
+      color: #0b57d0;
+      margin-bottom: 10px;
+    }
+
+    .hero h3 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #444;
+    }
+
+    .hero p {
+      max-width: 800px;
+      font-size: 18px;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      padding: 14px 30px;
+      background: #0b57d0;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0842a0;
+    }
+
+    /* OPPORTUNITIES SECTION */
+
+    .section-title {
+      text-align: center;
+      margin-top: 70px;
+      font-size: 40px;
+      color: #0b57d0;
+    }
+
+    .opportunities {
+      padding: 50px 8%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card h2 {
+      margin-bottom: 15px;
+      color: #0b57d0;
+    }
+
+    .card p {
+      line-height: 1.6;
+      color: #555;
+    }
+
+    /* IIT SECTION */
+
+    .iit-section {
+      padding: 70px 8%;
+      text-align: center;
+    }
+
+    .iit-logos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .iit-logos img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    /* ELIGIBILITY */
+
+    .eligibility {
+      padding: 70px 8%;
+      background: white;
+      margin-top: 50px;
+    }
+
+    .eligibility h1 {
+      text-align: center;
+      color: #0b57d0;
+      margin-bottom: 30px;
+      font-size: 40px;
+    }
+
+    .eligibility ul {
+      max-width: 800px;
+      margin: auto;
+      line-height: 2;
+      font-size: 18px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      margin-top: 60px;
+      background: #0b57d0;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    @media(max-width:768px) {
+
+      .hero h1 {
+        font-size: 45px;
+      }
+
+      .hero h3 {
+        font-size: 22px;
+      }
+
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+    <h2>GATE CSE PREP TOOL</h2>
+
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Syllabus</a></li>
+      <li><a href="#">Quiz</a></li>
+      <li><a href="#">PYQs</a></li>
+      <li><a href="#">Progress</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <h1>GATE</h1>
+
+    <h3>Graduate Aptitude Test in Engineering</h3>
+
+    <p>
+      Prepare smarter for GATE CSE with quizzes, PYQs, topic-wise practice,
+      performance analysis, and progress tracking — all in one platform.
+    </p>
+
+    <a href="#" class="btn">Start Preparation</a>
+
+  </section>
+
+  <!-- OPPORTUNITIES -->
+
+  <h1 class="section-title">Opportunities After GATE</h1>
+
+  <section class="opportunities">
+
+    <div class="card">
+      <h2>M.Tech in IITs</h2>
+      <p>
+        Get admission into top IITs, NITs, and IIITs for higher studies
+        and research opportunities.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>PSU Jobs</h2>
+      <p>
+        Companies like ONGC, IOCL, NTPC, BHEL and many PSUs recruit
+        through GATE scores.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Research Career</h2>
+      <p>
+        Build a career in research, AI, cybersecurity, data science,
+        and advanced computer science domains.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Higher Studies Abroad</h2>
+      <p>
+        Some international universities also accept GATE scores for
+        postgraduate admissions.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- IIT LOGOS -->
+
+  <section class="iit-section">
+
+    <h1 class="section-title">Top Institutes</h1>
+
+    <div class="iit-logos">
+
+      <img src="iit_B.jpg" alt="IIT Bombay">
+
+      <img src="iitd.png" alt="IIT Delhi">
+
+      <img src="iitkgp.png" alt="IIT KGP">
+
+      <img src="iitm.png" alt="IIT Madras">
+
+      <img src="iisc.png" alt="IISC Bangalore">
+      <img src="iit_kan.png" alt="IIT Kanpur">
+      <img src="iitg.png" alt="IIT Guwahati">
+
+
+    </div>
+
+  </section>
+
+  <!-- ELIGIBILITY -->
+
+  <section class="eligibility">
+
+    <h1>GATE Exam Eligibility</h1>
+
+    <ul>
+      <li>✔ Third and Final year students of Engineering/Technology are eligible.</li>
+
+      <li>✔ B.E / B.Tech / B.Sc / MCA / M.Tech students can apply.</li>
+
+      <li>✔ No age limit for appearing in GATE.</li>
+      <li>✔ The scorecard is valid till 3 years for the admission for M.Tech.</li>
+
+      <li>✔ Candidates from India and selected foreign countries can apply.</li>
+
+      <li>✔ Valid GATE score can help in admissions and PSU recruitment.</li>
+    </ul>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <h3>GATE CSE PREP TOOL</h3>
+
+    <p>
+      Your smart companion for GATE preparation 🚀
+    </p>
+
+  </footer>
+
+</body>
+
+</html>
